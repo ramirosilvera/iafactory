@@ -243,7 +243,7 @@ describe("pilares", () => {
     expect(r[2].valor).toBe("—");
     expect(r[3].tono).toBe("ok");
     expect(r[4].valor).toBe("—");
-    expect(r[0].nombre).toBe("Autonomía y mejora continua");
+    expect(r[0].nombre).toBe("Autonomía");
   });
   it("salud general promedia notas", () => {
     expect(saludGeneral(ps)).toEqual({ nota: 70, grado: "C" });
