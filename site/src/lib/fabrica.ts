@@ -485,7 +485,7 @@ export function calcularPilares(
       proximo: provs.length === 0 ? "Esperar datos de cuota de la PC." : conCupo === 0 ? "Esperar que se libere algún proveedor." : conCupo < provs.length ? "Que todos los proveedores tengan cupo." : hechas === 0 ? "Usar el cupo libre en trabajo real." : "",
     },
     {
-      n: 3, clave: "cinco-s", nombre: "5S", lema: "Orden y limpieza",
+      n: 3, clave: "cinco-s", nombre: "Arquitectura", lema: "Orden y limpieza",
       valor: ordenConDato.length ? String(ordenTotal) : "—", unidad: ordenConDato.length ? s(ordenTotal, "hallazgo de orden abierto", "hallazgos de orden abiertos") : "esperando datos de la PC",
       detalle: "Cuenta respaldos .bak y scripts sueltos en la raíz de cada proyecto, según la última auditoría.",
       tono: !ordenConDato.length ? "neutro" : ordenTotal > 0 ? "warn" : "ok",
