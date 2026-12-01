@@ -469,7 +469,7 @@ export function calcularPilares(
   const s = (n: number, uno: string, varios: string) => (n === 1 ? uno : varios);
   return [
     {
-      n: 1, clave: "autonomia", nombre: "Autonomía y mejora continua", lema: "Automática, reversible y medida",
+      n: 1, clave: "autonomia", nombre: "Autonomía", lema: "Automática, reversible y medida",
       valor: `${activos}/${ejs.length}`, unidad: s(activos, "ejecutor activo", "ejecutores activos"),
       detalle: `${hechas} ${s(hechas, "tarea hecha", "tareas hechas")} hoy · ${auditorias.length ? `${delta > 0 ? "+" : ""}${delta} pts vs. auditoría anterior` : "sin auditorías aún"} (${nuevos} ${s(nuevos, "hallazgo nuevo", "hallazgos nuevos")}, ${resueltos} ${s(resueltos, "resuelto", "resueltos")}). Mejora sola, mide el resultado y, si algo falla, revierte y frena.`,
       tono: pausados > 0 || (auditorias.length > 0 && delta < 0) ? "warn" : activos > 0 ? "ok" : "neutro",
@@ -485,7 +485,7 @@ export function calcularPilares(
       proximo: provs.length === 0 ? "Esperar datos de cuota de la PC." : conCupo === 0 ? "Esperar que se libere algún proveedor." : conCupo < provs.length ? "Que todos los proveedores tengan cupo." : hechas === 0 ? "Usar el cupo libre en trabajo real." : "",
     },
     {
-      n: 3, clave: "cinco-s", nombre: "Metodología 5S", lema: "Orden y limpieza",
+      n: 3, clave: "cinco-s", nombre: "Arquitectura", lema: "Orden y limpieza",
       valor: ordenConDato.length ? String(ordenTotal) : "—", unidad: ordenConDato.length ? s(ordenTotal, "hallazgo de orden abierto", "hallazgos de orden abiertos") : "esperando datos de la PC",
       detalle: "Cuenta respaldos .bak y scripts sueltos en la raíz de cada proyecto, según la última auditoría.",
       tono: !ordenConDato.length ? "neutro" : ordenTotal > 0 ? "warn" : "ok",
